@@ -61,6 +61,20 @@ Este documento registra el estatus actual de todos los procesos y solicitudes en
 **Fecha Fin**: 2026-11-25 14:49:45
 **Comentario**: La lectura autenticada de Supabase confirmó que el contrato 3 de Producción tiene origen web y queda fuera del filtro de alquileres del móvil, que exige origen móvil y usuario legado. La descarga automática de Producción solo consulta inquilinos. La versión instalada carece de una acción para descargar el contrato 3.
 
+### Reinstalación temporal de Alquilados en iPhone
+**Estatus**: `COMPLETED`
+**Fecha Inicio**: 2026-12-03 16:25:45
+**Fecha Fin**: 2026-12-03 16:29:38
+**Comentario**: Renovada la firma de desarrollo gratuita, válida hasta el 10 de diciembre de 2026 a las 16:26 en Santo Domingo. Alquilados se instaló sobre la copia del iPhone y se abrió correctamente después de reintentar el inicio.
+**Verificación**: El perfil figura válido en iOS. La base del teléfono es idéntica byte por byte al respaldo previo y conserva los cinco pagos.
+
+### Instalación duradera de Alquilados en iPhone
+**Estatus**: `PENDING`
+**Fecha Inicio**: 2026-12-03 16:22:19
+**Última Actualización**: 2026-12-03 16:23:28
+**Comentario**: La firma actual es de desarrollo personal, con vigencia de siete días. El perfil venció el 26 de noviembre de 2026 y iOS rechazó abrir la app. El Mac tiene una identidad de desarrollo válida y ninguna identidad local de distribución.
+**Punto Detención**: Confirmar si hay una membresía activa de Apple Developer Program y seleccionar la distribución antes de firmar la versión duradera.
+
 ### Autoría en los comprobantes de pago
 **Estatus**: `COMPLETED`
 **Fecha Inicio**: 2026-11-25 16:06:51
